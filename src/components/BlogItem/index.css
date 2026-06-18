@@ -1,0 +1,39 @@
+/* Write your CSS code here */
+
+.blog-item{
+    width: 100%;
+    border-bottom: 1px solid #e7e5ea;
+    list-style-type: none;
+}
+
+.blog-details-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.blog-title{
+    font-style:normal ;
+    font-weight: 900;
+    font-size: 18px;
+    color: #12022f;
+}
+
+*{
+    font-family: "roboto";
+}
+
+.blog-published-date{
+    font-size: 16px;
+    line-height: 26px;
+    color: #9aa5b1;
+}
+
+.blog-description{
+    font-size: 16px;
+    color: #9aa5b1;
+}
+
+
+
+
